@@ -13,7 +13,7 @@ The project ID can be found in the Gitlab UI.
 ### GitLab 11.x
 
 1. Visit the project's main page.
-2. The project ID should be below the project's name at the top of the page.
+2. The project ID should be visible below the project's name at the top of the page.
 
 ### GitLab 10.x
 
